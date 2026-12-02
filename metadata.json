@@ -1,0 +1,6 @@
+{
+  "name": "ZenZone: CalmCode Retreat",
+  "description": "A calm Scandinavian-inspired examination stress relief companion for university students with Box Breathing, Exam Panic SOS, Desk Yoga, Ambient Soundscapes, Mood Journal, Meditation Timer, and Campus Calm Wall.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
